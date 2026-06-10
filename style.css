@@ -1,4 +1,4 @@
-/* Обнуление базовых стилей */
+/* ГЋГЎГ­ГіГ«ГҐГ­ГЁГҐ ГЎГ Г§Г®ГўГ»Гµ Г±ГІГЁГ«ГҐГ© */
 * {
     margin: 0;
     padding: 0;
@@ -19,7 +19,7 @@ body {
     padding: 0 20px;
 }
 
-/* Шапка */
+/* ГГ ГЇГЄГ  */
 .header {
     background-color: #5c83ff;
     color: white;
@@ -43,7 +43,7 @@ body {
     height: 30px;
 }
 
-/* Секции (Чередование контента) */
+/* Г‘ГҐГЄГ¶ГЁГЁ (Г—ГҐГ°ГҐГ¤Г®ГўГ Г­ГЁГҐ ГЄГ®Г­ГІГҐГ­ГІГ ) */
 .section {
     display: flex;
     align-items: center;
@@ -57,7 +57,7 @@ body {
 }
 
 .features-section {
-    flex-direction: row-reverse; /* Картинка справа, текст слева */
+    flex-direction: row-reverse; /* ГЉГ Г°ГІГЁГ­ГЄГ  Г±ГЇГ°Г ГўГ , ГІГҐГЄГ±ГІ Г±Г«ГҐГўГ  */
 }
 
 .image-block {
@@ -97,7 +97,7 @@ h1, h2 {
     text-transform: uppercase;
 }
 
-/* Кнопка "Скачать" в стиле каменной трубы */
+/* ГЉГ­Г®ГЇГЄГ  "Г‘ГЄГ Г·Г ГІГј" Гў Г±ГІГЁГ«ГҐ ГЄГ Г¬ГҐГ­Г­Г®Г© ГІГ°ГіГЎГ» */
 .download-btn {
     display: inline-block;
     background: #4e4e4e;
@@ -116,7 +116,7 @@ h1, h2 {
     transform: scale(1.05);
 }
 
-/* Список фич */
+/* Г‘ГЇГЁГ±Г®ГЄ ГґГЁГ· */
 .sub-heading {
     color: #888;
     margin-bottom: 20px;
@@ -134,10 +134,10 @@ h1, h2 {
     font-size: 0.95rem;
 }
 
-/* Секция: Целевая аудитория (с шахматным фоном) */
+/* Г‘ГҐГЄГ¶ГЁГї: Г–ГҐГ«ГҐГўГ Гї Г ГіГ¤ГЁГІГ®Г°ГЁГї (Г± ГёГ ГµГ¬Г ГІГ­Г»Г¬ ГґГ®Г­Г®Г¬) */
 .audience-section {
     background-color: #f0f0f0;
-    /* Создаем легкий шахматный узор как на макете */
+    /* Г‘Г®Г§Г¤Г ГҐГ¬ Г«ГҐГЈГЄГЁГ© ГёГ ГµГ¬Г ГІГ­Г»Г© ГіГ§Г®Г° ГЄГ ГЄ Г­Г  Г¬Г ГЄГҐГІГҐ */
     background-image: linear-gradient(45deg, #e8e8e8 25%, transparent 25%), 
                       linear-gradient(-45deg, #e8e8e8 25%, transparent 25%), 
                       linear-gradient(45deg, transparent 75%, #e8e8e8 75%), 
@@ -161,7 +161,7 @@ h1, h2 {
     font-weight: bold;
 }
 
-/* Синяя секция отзывов и CTA */
+/* Г‘ГЁГ­ГїГї Г±ГҐГЄГ¶ГЁГї Г®ГІГ§Г»ГўГ®Гў ГЁ CTA */
 .cta-reviews-section {
     background-color: #5c83ff;
     color: white;
@@ -189,7 +189,7 @@ h1, h2 {
     margin-top: 10px;
 }
 
-/* Сетка карточек для отзывов (3 в ряд, 2 строки) */
+/* Г‘ГҐГІГЄГ  ГЄГ Г°ГІГ®Г·ГҐГЄ Г¤Г«Гї Г®ГІГ§Г»ГўГ®Гў (3 Гў Г°ГїГ¤, 2 Г±ГІГ°Г®ГЄГЁ) */
 .reviews-grid {
     display: grid;
     grid-template-columns: repeat(3, 1fr);
@@ -198,20 +198,20 @@ h1, h2 {
 }
 
 .review-card {
-    background-color: #f4f7ff; /* Светлый тон для карточек */
+    background-color: #f4f7ff; /* Г‘ГўГҐГІГ«Г»Г© ГІГ®Г­ Г¤Г«Гї ГЄГ Г°ГІГ®Г·ГҐГЄ */
     height: 150px;
     border-radius: 4px;
     box-shadow: 0 4px 6px rgba(0,0,0,0.1);
 }
 
-/* Подвал */
+/* ГЏГ®Г¤ГўГ Г« */
 .footer {
     background-color: #5c83ff;
     height: 60px;
     border-top: 1px solid rgba(255,255,255,0.2);
 }
 
-/* Адаптивность для мобильных устройств */
+/* ГЂГ¤Г ГЇГІГЁГўГ­Г®Г±ГІГј Г¤Г«Гї Г¬Г®ГЎГЁГ«ГјГ­Г»Гµ ГіГ±ГІГ°Г®Г©Г±ГІГў */
 max-width: 768px {
     .section {
         flex-direction: column !important;
@@ -225,6 +225,6 @@ max-width: 768px {
 items: center;
     }
     .reviews-grid {
-        grid-template-columns: 1fr; /* На мобилках отзывы встанут в один столбец */
+        grid-template-columns: 1fr; /* ГЌГ  Г¬Г®ГЎГЁГ«ГЄГ Гµ Г®ГІГ§Г»ГўГ» ГўГ±ГІГ Г­ГіГІ Гў Г®Г¤ГЁГ­ Г±ГІГ®Г«ГЎГҐГ¶ */
     }
 }-
